@@ -44,3 +44,7 @@ Estimate item parameters from response data matrices
 ### Phase 5 - Diagnostics
 
 - TBD. Need to read more
+
+### Phase 6 - Improvements
+
+- support handling missing data?

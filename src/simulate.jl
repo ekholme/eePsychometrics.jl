@@ -1,5 +1,3 @@
-using Distributions
-using Random
 
 """
     simulate_1pl(n::Int, m::Int) -> BitMatrix

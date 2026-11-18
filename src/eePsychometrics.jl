@@ -1,7 +1,19 @@
 module eePsychometrics
 
-include("simulate.jl")
+using Statistics
+using Distributions
+using Random
 
-export simulate_1pl
+include("simulate.jl")
+include("ctt.jl")
+include("reliability.jl")
+
+export simulate_1pl,
+    total_scores,
+    mean_score,
+    mean_scores,
+    ctt_item_difficulty,
+    ctt_item_discrimination,
+    cronbach_alpha
 
 end
