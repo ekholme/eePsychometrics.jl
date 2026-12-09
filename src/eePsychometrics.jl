@@ -14,6 +14,7 @@ export simulate_1pl,
     mean_scores,
     ctt_item_difficulty,
     ctt_item_discrimination,
-    cronbach_alpha
+    cronbach_alpha,
+    kr20
 
 end
